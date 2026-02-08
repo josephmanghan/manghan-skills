@@ -1,0 +1,12 @@
+{
+  "name": "manghan-skills",
+  "version": "1.0.0",
+  "description": "A public repository for developing and publishing custom agent skills to skills.sh",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  }
+}
