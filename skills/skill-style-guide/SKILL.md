@@ -197,7 +197,7 @@ _Italics_ - use sparingly:
 - For subtle emphasis if needed
 
 > Blockquotes - minimal use: Use for important notes/warnings when needed.
-Avoid overuse - breaks visual flow.
+> Avoid overuse - breaks visual flow.
 
 ## Examples
 
