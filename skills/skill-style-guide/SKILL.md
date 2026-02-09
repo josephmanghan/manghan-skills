@@ -41,7 +41,8 @@ Use markdown headers for section boundaries. Avoid nesting beyond h3.
 
 ### YAML Frontmatter
 
-For SKILL.md files following the [Agent Skills open standard](https://agentskills.io/). This frontmatter is required and distinct from optional YAML blocks in the body.
+For SKILL.md files following the [Agent Skills open standard](https://agentskills.io/).
+This frontmatter is required and distinct from optional YAML blocks in the body.
 
 Skills MUST include `name` and `description`. Skills SHOULD include `metadata.version` and `metadata.author`. Description MUST include when to trigger.
 
@@ -57,18 +58,22 @@ metadata:
 
 ### Optional YAML Blocks
 
-Use YAML blocks for structured configuration when needed. Place near top of body after frontmatter. No required fields - use what makes sense.
+Use YAML blocks for structured configuration when needed.
+Place near top of body after frontmatter.
+No required fields - use what makes sense.
 
 ```yaml
 context: financial datasets
 output_format: JSON
 ```
 
-Do not nest under top-level keys. Prefer YAML blocks over prose paragraphs for configuration.
+Don't nest under top-level keys.
+Prefer YAML blocks over prose paragraphs for configuration.
 
 ### Semantic Line Breaks
 
-One clause per line. Easier to edit, better git diffs, same rendered output.
+One clause per line.
+Easier to edit, better git diffs, same rendered output.
 
 **Before:**
 
@@ -95,9 +100,11 @@ Use flat hierarchy. Stay at h2-h3:
 ❌ Going to #### or deeper (reduces scannability)
 ✅ ## Major sections, ### subsections when needed
 
-Maintain linear reading flow. All readers encounter same sections in same order.
+Maintain linear reading flow.
+All readers encounter same sections in same order.
 
-Note: Conditional logic within instructions is fine ("If X, then Y"). This principle applies to document architecture, not instruction details.
+Note: Conditional logic within instructions is fine ("If X, then Y").
+This principle applies to document architecture, not instruction details.
 
 ## Language
 
@@ -124,11 +131,13 @@ Drop articles and auxiliaries where meaning preserved.
 
 ❌ "When the user provides a document" ✅ "When user provides document"
 
-Use in lists and instructions. Preserve clarity over compression.
+Use in lists and instructions.
+Preserve clarity over compression.
 
 ### Sentence Length
 
-Target 20 words maximum. Shorter sentences increase comprehension and reduce tokens.
+Target 20 words maximum.
+Shorter sentences increase comprehension and reduce tokens.
 
 ❌ "When the agent receives a document from the user it should first check if the format is supported and if not return an error."
 
@@ -187,7 +196,8 @@ _Italics_ - use sparingly:
 
 - For subtle emphasis if needed
 
-> Blockquotes - minimal use: Use for important notes or warnings when needed. Avoid overuse - breaks visual flow.
+> Blockquotes - minimal use: Use for important notes/warnings when needed.
+Avoid overuse - breaks visual flow.
 
 ## Examples
 
