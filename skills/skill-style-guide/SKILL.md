@@ -17,6 +17,14 @@ validation: assets/checklist.md
 
 Write skills and prompts that are scannable at-a-glance and token-efficient.
 
+## Essential Structure
+
+1. **YAML frontmatter** - Identity, metadata, when to trigger
+2. **Main content** - Core instructions and guidance
+3. **Critical rules** - Constraints and boundaries
+
+Structure adapts as needed; additional sections may be added.
+
 ## Structure
 
 ### Headers
@@ -35,12 +43,15 @@ Use markdown headers for section boundaries. Avoid nesting beyond h3.
 
 For SKILL.md files following the [Agent Skills open standard](https://agentskills.io/). This frontmatter is required and distinct from optional YAML blocks in the body.
 
-Skills MUST include `name` and `description`. Description MUST include when to trigger.
+Skills MUST include `name` and `description`. Skills SHOULD include `metadata.version` and `metadata.author`. Description MUST include when to trigger.
 
 ```yaml
 ---
 name: skill-name
 description: What it does and when to use it
+metadata:
+  version: '1.0.0'
+  author: Your Name
 ---
 ```
 
@@ -71,6 +82,23 @@ When the agent receives input validate it first and if validation fails respond 
 When agent receives input validate it first. If validation fails respond with error message.
 ```
 
+### Sequential Flow
+
+Files flow top-to-bottom. Readers follow same path through sections.
+
+Avoid conditional document structure:
+
+❌ "For task A see Section 2; for task B skip to Section 4"
+
+Use flat hierarchy. Stay at h2-h3:
+
+❌ Going to #### or deeper (reduces scannability)
+✅ ## Major sections, ### subsections when needed
+
+Maintain linear reading flow. All readers encounter same sections in same order.
+
+Note: Conditional logic within instructions is fine ("If X, then Y"). This principle applies to document architecture, not instruction details.
+
 ## Language
 
 ### RFC 2119 Keywords
@@ -97,6 +125,16 @@ Drop articles and auxiliaries where meaning preserved.
 ❌ "When the user provides a document" ✅ "When user provides document"
 
 Use in lists and instructions. Preserve clarity over compression.
+
+### Sentence Length
+
+Target 20 words maximum. Shorter sentences increase comprehension and reduce tokens.
+
+❌ "When the agent receives a document from the user it should first check if the format is supported and if not return an error."
+
+✅ "Agent receives document. Check format compatibility. Return error for unsupported formats."
+
+Break complex ideas into multiple short sentences.
 
 ## Patterns
 

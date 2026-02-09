@@ -4,10 +4,13 @@ Use this checklist when creating or reviewing skills or agent instruction docume
 
 ## Structure
 
+- [ ] Essential structure follows: frontmatter → main content → critical rules
 - [ ] YAML frontmatter present for skills (name + description required)
+- [ ] Metadata includes version and author (SHOULD)
 - [ ] Description includes triggering contexts and use cases
 - [ ] Markdown headers used for section boundaries
 - [ ] No deep nesting (prefer h1-h3, avoid h4+)
+- [ ] Sequential flow maintained (flat hierarchy, no conditional document structure)
 - [ ] Optional YAML blocks used for structured config when needed
 - [ ] YAML blocks use flat structure (no top-level keys)
 
@@ -17,6 +20,7 @@ Use this checklist when creating or reviewing skills or agent instruction docume
 - [ ] RFC 2119 keywords used for requirement levels (MUST/SHOULD/MAY/MUST NOT)
 - [ ] Telegraphic reductions applied appropriately (dropped articles/auxiliaries)
 - [ ] Semantic line breaks (one clause per line)
+- [ ] Sentences target 20 words maximum
 
 ## Content Patterns
 
